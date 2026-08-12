@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <!-- Metadatos y enlaces a fuentes y estilos -->
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>EL GATO FELIZ | Presupuesto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../css/styles.css" >
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/gato-naranja-con-rayas-sobre-una-alfombra.webp" alt="Logotipo de EL GATO FELIZ" width="900" height="480" >
+        <span class="brand-text">EL GATO FELIZ</span>
+      </a>
+      <!-- Navegación principal del sitio web -->
+      <nav class="top-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="../index.html">Inicio</a>
+        <a class="nav-link" href="productos.html">Productos</a>
+        <a class="nav-link active" href="presupuesto.html">Presupuesto</a>
+        <a class="nav-link" href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <p class="eyebrow">Solicita tu presupuesto</p>
+        <h1>Cuéntanos qué productos felinos necesitas y te responderemos pronto.</h1>
+        <p>Ayúdanos con los detalles para ofrecerte la mejor propuesta para tu gato.</p>
+      </section>
+
+n      <section class="form-card">
+        <!-- Formulario de presupuesto -->
+        <h2>Formulario de presupuesto</h2>
+        <form class="form-grid" action="#" method="post">
+          <div>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required minlength="2" maxlength="100" >
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required maxlength="254" >
+          </div>
+          <div>
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" name="telefono" type="tel" required pattern="[0-9]{7,15}" inputmode="tel" maxlength="15" >
+          </div>
+          <div>
+            <label for="mensaje">Detalle del pedido</label>
+            <textarea id="mensaje" name="mensaje" required minlength="10" rows="4"></textarea>
+          </div>
+          <div class="checkbox-row">
+            <input id="privacidad" name="privacidad" type="checkbox" required >
+            <label for="privacidad">Acepto la Política de privacidad</label>
+          </div>
+          <button type="submit">Solicitar presupuesto</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <!-- Información de la empresa y enlaces a redes sociales -->
+      <div>
+        <h3>EL GATO FELIZ</h3>
+        <p>Av. del Gato 123, Madrid</p>
+      </div>
+      <nav class="social-links" aria-label="Redes sociales">
+        <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+      </nav>
+      <div>
+        <!-- Información legal de la empresa -->
+        <p>© 2026 EL GATO FELIZ</p>
+        <p>Aviso legal · Política de privacidad</p>
+      </div>
+    </footer>
+  </body>
+</html>
